@@ -1,15 +1,13 @@
 ```js 
 {
 bets: {
-    id: 4504, 
-    person: "Deposit", 
-    couple: "Deposit", 
-    sport: "", 
-    bet: "Deposit - INTERNET TP06", 
-    couple: "Free Bet"
-    id: 4505
-    percentage: ""
-    person: "Free Bet"
-    sport: ""
+   amountBet: "1"
+   amountWon: "Not winner"
+   bet: "England v Panama 4023 1st Goal ScorerW Indies v S Lanka-3rd Test 8835 Head to Head"
+   couple: "Bielby/Hart"
+   id: 4503
+   percentage: ""
+   person: "Tom"
+   sport: ""
   }
 }

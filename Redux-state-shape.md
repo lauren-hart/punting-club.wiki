@@ -1,4 +1,6 @@
- bets: {
+```js 
+{
+bets: {
     id: 4504, 
     person: "Deposit", 
     couple: "Deposit", 
@@ -10,3 +12,4 @@
     person: "Free Bet"
     sport: ""
   }
+}
